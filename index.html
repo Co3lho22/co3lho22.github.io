@@ -8,7 +8,8 @@
 
   <link rel="stylesheet" href="assets/css/main.css">
 
-  <link rel="icon" href="favicon.ico">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
@@ -16,127 +17,121 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <button id="theme-toggle" aria-label="Toggle theme">
-    <span id="theme-icon">&#9788;</span>
-  </button>
-
   <div class="container">
 
-    <header class="hero">
-      <div class="hero-inner">
-        <div class="avatar">
-          <!-- Replace with your photo: <img src="assets/images/me.jpg" alt="Diogo Coelho"> -->
-        </div>
-        <div class="hero-text">
-          <h1>Diogo Coelho</h1>
-          <p class="alias">co3lho22</p>
-          <p class="tagline">Security Researcher &middot; Porto, Portugal</p>
-        </div>
-      </div>
+    <header>
+      <h1>Diogo Coelho</h1>
+      <p class="handle">co3lho22</p>
+      <p class="tagline">Security Researcher · Porto, Portugal</p>
     </header>
+
+    <nav>
+      <a href="#about">about</a>
+      <a href="#education">education</a>
+      <a href="#highlights">highlights</a>
+      <a href="#rabbit-holes">rabbit holes</a>
+      <a href="#contact">contact</a>
+      <button id="theme-toggle">[light]</button>
+    </nav>
+
+    <hr>
 
     <main>
 
       <section id="about">
         <h2>About</h2>
         <p>
-          Beginning a PhD at Universidade do Porto, INEGI, and LSTS.FEUP, sitting at the intersection of embedded
-          security, IoT, and autonomous systems. My research targets the security of unmanned vehicles,
-          with a particular focus on unmanned maritime vehicles (UMVs) — where hostile environments,
-          hardware attack vectors, resource-constrained platforms, and the absence of trusted
-          infrastructure make every classical security assumption a liability.
+          Beginning a PhD at Universidade do Porto, sitting at the
+          intersection of embedded security and autonomous systems. Research targets the security
+          of unmanned vehicles — hardware-rooted identity, decentralized authentication, and
+          the attack surface of unmanned maritime vehicles in contested environments.
         </p>
         <p>
-          Background in offensive security — binary exploitation, reverse engineering, and CTF competitions.
+          Background in offensive security — binary exploitation, reverse engineering,
+          and CTF competitions with <a href="https://xstf.pt/">xSTF</a>.
         </p>
       </section>
+
+      <hr>
 
       <section id="education">
         <h2>Education</h2>
         <div class="timeline">
           <div class="entry">
-            <span class="year">2026 &ndash; present</span>
+            <span class="year">2026–present</span>
             <div>
               <strong>PhD Computer Science</strong>
-              <span class="institution">Universidade do Porto &middot; INEGI &middot; LSTS.FEUP</span>
+              <span class="detail">Universidade do Porto · INEGI · LSTS.FEUP</span>
             </div>
           </div>
           <div class="entry">
-            <span class="year">2024 &ndash; 2026</span>
+            <span class="year">2024–2026</span>
             <div>
               <strong>MSc Cybersecurity</strong>
-              <span class="institution">Universidade do Porto</span>
+              <span class="detail">Universidade do Porto</span>
             </div>
           </div>
           <div class="entry">
-            <span class="year">2020 &ndash; 2024</span>
+            <span class="year">2020–2024</span>
             <div>
               <strong>BSc Computer Science</strong>
-              <span class="institution">Universidade do Porto</span>
+              <span class="detail">Universidade do Porto</span>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="achievements">
-        <h2>Achievements</h2>
-        <ul>
-          <li>Starting a PhD in the security of unmanned systems at Universidade do Porto, INEGI, and LSTS.FEUP — a goal I've had for a while, now in an area I genuinely find fascinating</li>
-          <li>Member of xSTF, competing nationally and internationally in CTF competitions</li>
+      <hr>
 
+      <section id="highlights">
+        <h2>Highlights</h2>
+        <ul>
+          <li>Started a PhD in 2026 — a big goal of mine</li>
+          <li>4th place Europe — CSAW CTF 2025, with <a href="https://xstf.pt/">xSTF</a></li>
         </ul>
       </section>
 
-      <section id="work">
-        <h2>What I Do</h2>
-        <div class="cards">
-          <a href="https://ctf.co3lho22.com" class="card">
-            <h3>CTF Player &amp; Author</h3>
-            <p>Grinding on pwn.college and HackTheBox, occasionally authoring challenges, and team competing with xSTF.</p>
-          </a>
-          <a href="https://research.co3lho22.com" class="card">
-            <h3>Security Research</h3>
-            <p>PhD research and papers alongside personal projects on things that caught my attention.</p>
-          </a>
-        </div>
-      </section>
+      <hr>
 
       <section id="interests">
-        <h2>Areas of Interest</h2>
-        <ul class="tags">
-          <li>Binary Exploitation</li>
-          <li>Hardware Security</li>
-          <li>Embedded Systems Security</li>
-          <li>Unmanned Systems Security</li>
-          <li>Space Systems Security</li>
-          <li>Vulnerability Research</li>
-          <li>Red Teaming</li>
+        <h2>Interests</h2>
+        <p>binary exploitation · hardware security · embedded systems · unmanned systems · space systems security · vulnerability research · red teaming</p>
+      </section>
+
+      <hr>
+
+      <section id="rabbit-holes">
+        <h2>Rabbit holes</h2>
+        <ul>
+          <li><a href="https://research.co3lho22.com">research.co3lho22.com</a> — PhD work, vulnerability research, security projects</li>
         </ul>
       </section>
+
+      <hr>
 
       <section id="contact">
         <h2>Contact</h2>
-        <p>Reach me at <a href="mailto:contact@co3lho22.com">contact@co3lho22.com</a></p>
+        <p><a href="mailto:contact@co3lho22.com">contact@co3lho22.com</a></p>
       </section>
 
     </main>
 
+    <hr>
+
     <footer>
-      <div class="social">
-        <a href="https://github.com/Co3lho22" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://x.com/co3lho22" target="_blank" rel="noopener">X</a>
-        <a href="https://linkedin.com/in/diogocoelho22" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
-      </div>
+      <a href="https://github.com/Co3lho22">github</a>
+      <span class="sep">·</span>
+      <a href="https://x.com/co3lho22">x</a>
+      <span class="sep">·</span>
+      <a href="https://linkedin.com/in/diogocoelho22">linkedin</a>
     </footer>
 
   </div>
 
   <script src="assets/js/theme.js"></script>
-  <script src="assets/js/main.js"></script>
 </body>
 </html>
